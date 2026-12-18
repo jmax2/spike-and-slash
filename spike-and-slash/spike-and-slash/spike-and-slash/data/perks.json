@@ -1,0 +1,88 @@
+[
+	{
+		"id": "fireball",
+		"name": "Palla di Fuoco",
+		"desc": "Al primo rimbalzo dopo una schiacciata la palla esplode: 12 danni per livello ai nemici nel raggio.",
+		"max_stacks": 3,
+		"trigger": {
+			"event": "ball_bounced",
+			"filter": {"bounces": 1, "last_hit": "spike"},
+			"effect": "burst",
+			"params": {"radius": 130, "damage": 12}
+		}
+	},
+	{
+		"id": "heavy_arm",
+		"name": "Braccio pesante",
+		"desc": "+20% di danno della palla per livello.",
+		"max_stacks": 5,
+		"stats": {"damage_pct": 20}
+	},
+	{
+		"id": "golden_hands",
+		"name": "Mani d'oro",
+		"desc": "Il rally cresce piu' in fretta: +0,10 al moltiplicatore per ogni colpo in aria, per livello.",
+		"max_stacks": 3,
+		"stats": {"rally_step": 0.1}
+	},
+	{
+		"id": "lively_bounce",
+		"name": "Rimbalzo vivace",
+		"desc": "I rimbalzi perdono meno danno: +0,10 al fattore di conservazione, per livello.",
+		"max_stacks": 3,
+		"stats": {"bounce_decay": 0.1}
+	},
+	{
+		"id": "quick_recall",
+		"name": "Richiamo rapido",
+		"desc": "-25% al tempo di attesa del richiamo della palla, per livello.",
+		"max_stacks": 3,
+		"stats": {"recall_cooldown_pct": -25}
+	},
+	{
+		"id": "winged_shoes",
+		"name": "Scarpe alate",
+		"desc": "+15% di velocita' e +10% di salto per livello.",
+		"max_stacks": 3,
+		"stats": {"speed_pct": 15, "jump_pct": 10}
+	},
+	{
+		"id": "knee_pads",
+		"name": "Ginocchiere rinforzate",
+		"desc": "+20 HP massimi per livello (e +20 HP subito).",
+		"max_stacks": 3,
+		"stats": {"max_hp": 20}
+	},
+	{
+		"id": "wide_reach",
+		"name": "Presa ampia",
+		"desc": "+20 al raggio entro cui riesci a colpire la palla, per livello.",
+		"max_stacks": 3,
+		"stats": {"hit_radius": 20}
+	},
+	{
+		"id": "team_spirit",
+		"name": "Spirito di squadra",
+		"desc": "Ogni nemico sconfitto ti cura di 3 HP per livello.",
+		"max_stacks": 3,
+		"trigger": {
+			"event": "target_died",
+			"effect": "heal",
+			"params": {"amount": 3}
+		}
+	},
+	{
+		"id": "serve_power",
+		"name": "Servizio potente",
+		"desc": "+15% di velocita' della schiacciata per livello.",
+		"max_stacks": 3,
+		"stats": {"spike_speed_pct": 15}
+	},
+	{
+		"id": "thick_skin",
+		"name": "Pelle dura",
+		"desc": "+0,4 secondi di invulnerabilita' dopo un colpo subito, per livello.",
+		"max_stacks": 2,
+		"stats": {"invuln_time": 0.4}
+	}
+]

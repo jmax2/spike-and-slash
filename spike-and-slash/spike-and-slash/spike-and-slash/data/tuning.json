@@ -1,0 +1,29 @@
+{
+	"_nota": "Valori di bilanciamento. Cambiali qui senza toccare il codice. Una chiave mancante usa il valore di base nel codice.",
+
+	"player_max_hp": 100,
+	"player_invuln_time": 1.2,
+	"hit_radius": 90,
+	"hit_buffer": 0.15,
+	"jump_buffer": 0.12,
+	"coyote_time": 0.10,
+	"air_jumps": 1,
+	"air_jump_mult": 0.9,
+	"dash_speed": 760,
+	"dash_time": 0.16,
+	"dash_cooldown": 1.4,
+	"dash_recovery": 0.3,
+	"recovery_speed_mult": 0.35,
+
+	"runner_speed": 100,
+	"runner_contact_damage": 10,
+	"boss_contact_damage": 15,
+	"boss_charge_damage": 30,
+	"projectile_damage": 15,
+
+	"drop_time": 0.3,
+	"platforms": [[250, 550, 240], [700, 430, 240]],
+
+	"heal_between_rooms": 35,
+	"rooms": [[2, 3], [4, 6], [5, 7, "boss"]]
+}

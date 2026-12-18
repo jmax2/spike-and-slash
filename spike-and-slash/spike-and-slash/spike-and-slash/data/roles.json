@@ -1,0 +1,26 @@
+[
+	{
+		"id": "smasher",
+		"name": "Schiacciatore",
+		"desc": "Colpi devastanti: +25% di danno e +10% di velocita' della schiacciata. Ma e' fragile: -20 HP massimi.",
+		"stats": {"damage_pct": 25, "spike_speed_pct": 10, "max_hp": -20},
+		"unlock": {"type": "default"},
+		"unlock_text": ""
+	},
+	{
+		"id": "libero",
+		"name": "Libero",
+		"desc": "Difesa e recupero: +30 HP massimi, richiamo con -40% di attesa, +10% di velocita'. Colpisce piu' piano: -15% di danno.",
+		"stats": {"max_hp": 30, "recall_cooldown_pct": -40, "speed_pct": 10, "damage_pct": -15},
+		"unlock": {"type": "runs_completed", "value": 1},
+		"unlock_text": "Completa un girone"
+	},
+	{
+		"id": "middle",
+		"name": "Centrale",
+		"desc": "Controllo dell'area: +30 al raggio di colpo, +0,3 s di invulnerabilita', +10% di salto. E' un po' lento: -10% di velocita'.",
+		"stats": {"hit_radius": 30, "invuln_time": 0.3, "jump_pct": 10, "speed_pct": -10},
+		"unlock": {"type": "best_rank", "value": "ARGENTO"},
+		"unlock_text": "Chiudi un girone con classifica ARGENTO o ORO"
+	}
+]
